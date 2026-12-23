@@ -28,6 +28,7 @@
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/yashwanth1-8/Leetcode_DSA/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1539-kth-missing-positive-number](https://github.com/yashwanth1-8/Leetcode_DSA/tree/master/1539-kth-missing-positive-number) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/yashwanth1-8/Leetcode_DSA/tree/master/1636-sort-array-by-increasing-frequency) |
+| [1752-check-if-array-is-sorted-and-rotated](https://github.com/yashwanth1-8/Leetcode_DSA/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 ## Dynamic Programming
 |  |
 | ------- |
